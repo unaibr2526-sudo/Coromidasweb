@@ -1,2 +1,59 @@
 # Coromidasweb
 Tienda de Patatas
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Patatas Fritas 🍟</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>🍟 Patatas Fritas</h1>
+    <p>El sitio definitivo para amantes de las patatas fritas</p>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <h2>Bienvenido a la web más crujiente 😋</h2>
+      <p>Descubre tipos, recetas y curiosidades de las patatas fritas.</p>
+    </section>
+
+    <section class="cards">
+
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?french-fries" />
+        <h3>Clásicas</h3>
+        <p>Las típicas patatas fritas doradas y saladas.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?loaded-fries" />
+        <h3>Con queso</h3>
+        <p>Patatas fritas con queso derretido y bacon.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?spicy-fries" />
+        <h3>Picantes</h3>
+        <p>Con especias para los más atrevidos.</p>
+      </div>
+
+    </section>
+
+    <button onclick="mensaje()">Haz clic si amas las patatas 🍟</button>
+
+    <p id="msg"></p>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Patatas Fritas Web 🍟</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
